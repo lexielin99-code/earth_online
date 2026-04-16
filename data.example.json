@@ -1,0 +1,51 @@
+{
+  "user": { "name": "你的代号", "created_at": "" },
+  "skills": {
+    "learning": {
+      "xp": 0,
+      "level": 1,
+      "sub": {
+        "ai_intake":   { "xp": 0, "level": 1, "last_checkin_date": null },
+        "vibe_coding": { "xp": 0, "level": 1, "works": [] }
+      }
+    },
+    "fitness": {
+      "xp": 0,
+      "level": 1,
+      "sub": {
+        "back":           { "xp": 0, "level": 1 },
+        "chest_shoulder": { "xp": 0, "level": 1 },
+        "glutes_legs":    { "xp": 0, "level": 1 }
+      }
+    },
+    "reading": {
+      "xp": 0,
+      "level": 1,
+      "currently_reading": [],
+      "bookshelf": [],
+      "category_counts": {
+        "心理学": 0,
+        "专业": 0,
+        "经济": 0,
+        "其他": 0
+      }
+    },
+    "social_media": {
+      "platform": "xiaohongshu",
+      "followers": 0,
+      "level": 1,
+      "posts_this_week": 0,
+      "week_start_date": null
+    }
+  },
+  "achievements": [],
+  "travel": {
+    "year": 2026,
+    "timeline": [],
+    "wishlist": []
+  },
+  "gray_skills": {
+    "shooting": { "unlocked": false, "level": 0 },
+    "tennis":   { "unlocked": false, "level": 0 }
+  }
+}
